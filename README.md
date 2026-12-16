@@ -18,6 +18,13 @@
 - **End-to-end project delivery:** from defining KPIs and cleaning data to building dashboards and writing recommendations.
 - **Clear communication:** every project repo includes a README that explains the problem, approach, findings, and actions.
 
+## 🧪 Technical highlights (demonstrated in projects)
+
+- **SQL:** multi-table joins, aggregations, CTEs/subqueries, running totals, median calculation, anti-joins, and above-average comparisons — applied to 14 real business questions.
+- **Python:** pandas cleaning and validation, datetime handling, fact–dimension joins, grouped rates, correlation checks, and matplotlib visualisations on a 75,000-row dataset.
+- **Excel:** 4-page dashboard design, KPI definition, capacity/utilisation metrics, and financial analysis (CAPEX, EBITDA, payback, ROI).
+- **Power BI:** 6-page executive dashboard design, KPI selection, and business storytelling for decision-makers.
+
 ## 📊 Impact at a glance
 
 | Metric | Project |
@@ -38,9 +45,22 @@
 | Tata Power EV Charging Analysis | Excel | Built a 4-page dashboard on usage, station utilisation, customer segments, and ROI-based expansion | [View repo](https://github.com/Aarroohii789/tata-power-ev-charging-excel-analysis) |
 | Main all-in-one project | Excel · SQL · Power BI · Python | Coming soon | — |
 
+## 🗂️ Repository guide
+
+| Repository | Start here | Also see |
+|---|---|---|
+| Olympic Insights (Power BI) | `README.md` | `docs/dashboard-pages.md`, dashboard PDF |
+| Amazon Brazil (SQL) | `README.md` | `docs/business-questions.md`, report PDF |
+| Apollo No-Show (Python) | `README.md` | `notebooks/*.ipynb`, `reports/*.html`, `docs/key-findings.md` |
+| Tata Power EV (Excel) | `README.md` | `docs/key-findings.md`, dashboard PDF |
+
+> Raw datasets are intentionally excluded. Power BI is shared as a report PDF in line with the submission guideline.
+
 ## 🎯 Looking for
 
 Entry-level **Data Analyst** roles and internships where I can work with real business data, build dashboards, and support decisions with clear analysis.
+
+- **Available for:** internships and entry-level roles — Jaipur / remote.
 
 ## 📚 Education & learning
 
