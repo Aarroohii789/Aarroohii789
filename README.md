@@ -1,18 +1,32 @@
 # Hi, I'm Arohi Sharma 👋
 
-BCom student and **aspiring Data Analyst** based in Jaipur, Rajasthan. I use Excel, SQL, Power BI, and Python to turn raw data into clear, decision-ready insights.
+**B.Com student & aspiring Data Analyst** based in Jaipur, Rajasthan. I turn raw data into clear, decision-ready insights using Excel, SQL, Power BI, and Python.
 
-> Currently building hands-on projects in analytics and business intelligence — one dataset at a time.
+![Open to Data Analyst roles and internships](https://img.shields.io/badge/Open%20to-Data%20Analyst%20roles%20%26%20internships-2ea44f?style=for-the-badge)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arohi-sharma-5608713a8) [![Email](https://img.shields.io/badge/Email-Say%20Hello-D14939?logo=gmail&logoColor=white)](mailto:arohishrama24122@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-@Aarroohii789-181717?logo=github&logoColor=white)](https://github.com/Aarroohii789)
 
-## 🛠️ Tools & skills
+---
 
-- **Microsoft Excel** — dashboards, pivot-style summaries, KPI design, financial analysis
-- **SQL** — joins, aggregations, CTEs, window functions, business querying
-- **Power BI** — report/dashboard design, KPI visuals, business storytelling
-- **Python** — pandas, matplotlib, exploratory data analysis (EDA)
-- **Analytics thinking** — defining the right question, scoping metrics, writing recommendations
+## 🧰 Tools I work with
+
+![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoft-excel&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?logo=matplotlib&logoColor=white)
+
+## 💼 What I bring
+
+- **Business foundation:** B.Com background, so I frame analysis around real decisions — revenue, cost, customers, and operations.
+- **End-to-end project delivery:** from defining KPIs and cleaning data to building dashboards and writing recommendations.
+- **Clear communication:** every project repo includes a README that explains the problem, approach, findings, and actions.
+
+## 📊 Impact at a glance
+
+| Metric | Project |
+|---|---|
+| **₹1.97 crore** revenue at risk identified from no-shows | Apollo Hospitals (Python) |
+| **30.2% → 11.4%** no-show rate with full reminders | Apollo Hospitals (Python) |
+| **14** business questions answered with SQL | Amazon Brazil (SQL) |
+| **6-page** executive dashboard | Olympic Insights (Power BI) |
+| **4-page** dashboard covering usage, utilisation & ROI | Tata Power EV Charging (Excel) |
 
 ## 📂 Portfolio projects
 
@@ -24,11 +38,14 @@ BCom student and **aspiring Data Analyst** based in Jaipur, Rajasthan. I use Exc
 | Tata Power EV Charging Analysis | Excel | Built a 4-page dashboard on usage, station utilisation, customer segments, and ROI-based expansion | [View repo](https://github.com/Aarroohii789/tata-power-ev-charging-excel-analysis) |
 | Main all-in-one project | Excel · SQL · Power BI · Python | Coming soon | — |
 
-Each repository includes a README with the business context, approach, key findings, and recommendations.
-
-## 🎯 What I'm looking for
+## 🎯 Looking for
 
 Entry-level **Data Analyst** roles and internships where I can work with real business data, build dashboards, and support decisions with clear analysis.
+
+## 📚 Education & learning
+
+- **B.Com student** — Jaipur, Rajasthan
+- Continuously improving SQL, Python analysis workflows, and dashboard storytelling.
 
 ## 📫 Let's connect
 
@@ -36,4 +53,4 @@ Entry-level **Data Analyst** roles and internships where I can work with real bu
 - **Email:** arohishrama24122@gmail.com
 - **Location:** Jaipur, Rajasthan, India
 
-⭐ If you find any of these projects useful, feel free to star the repositories!
+⭐ If any of these projects are useful, feel free to star the repositories!
