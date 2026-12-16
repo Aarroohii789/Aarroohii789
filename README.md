@@ -46,6 +46,14 @@ Entry-level **Data Analyst** roles and internships where I can work with real bu
 
 - **B.Com student** — Jaipur, Rajasthan
 - Continuously improving SQL, Python analysis workflows, and dashboard storytelling.
+- Completed a **5-month Data Analytics Mentorship Program with GenAI** (WsCube Tech, Nov 2026).
+
+## 🏅 Certification
+
+- **Data Analytics Mentorship Program with GenAI** — WsCube Tech (Jaipur Center)
+  - Completed a **5-month** program; issued **17 Nov 2026**
+  - Registration No.: `WS/2026/WSJP/55246`
+  - [Verify certificate](https://www.wscubetech.com/verify-certificate) · [View certificate](certificates/Data-Analytics-Mentorship-with-GenAI.pdf)
 
 ## 📫 Let's connect
 
