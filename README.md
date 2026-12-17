@@ -1,6 +1,6 @@
 # Hi, I'm Arohi Sharma 👋
 
-**B.Com student & aspiring Data Analyst** based in Jaipur, Rajasthan. I turn data into clear, decision-ready insights using Excel, SQL, Power BI, and Python.
+**B.Com (Pursuing) student & aspiring Data Analyst** based in Jaipur, Rajasthan. I turn data into clear, decision-ready insights using Excel, SQL, Power BI, and Python.
 
 [![Resume PDF](https://img.shields.io/badge/Resume-Download%20PDF-2EA44F?logo=adobeacrobatreader&logoColor=white)](resume/Arohi_Sharma_Data_Analyst_Resume.pdf) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arohi-sharma-5608713a8) [![Email](https://img.shields.io/badge/Email-Say%20Hello-D14939?logo=gmail&logoColor=white)](mailto:arohishrama24122@gmail.com) [![Phone](https://img.shields.io/badge/Phone-%2B91%207742727037-1A1A1A?logo=whatsapp&logoColor=white)](tel:+917742727037)
 
@@ -16,7 +16,8 @@
 
 ## Education
 
-**Bachelor of Commerce (B.Com)** — Kota, Rajasthan
+**Bachelor of Commerce (B.Com), Pursuing** — Kota University, Kota, Rajasthan (Expected 2027)  
+Relevant coursework: Statistics, Business Mathematics, Accounting, Data Analysis (Excel & SQL)
 
 ## Projects
 
